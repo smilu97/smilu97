@@ -2,8 +2,6 @@
 
 **Software Engineer — APM / Observability & Offline-to-Online Backend Systems**
 
-대규모 시스템의 성능을 관측하고 병목을 진단하는 일(APM·Observability)과 오프라인 현장의 제약을 백엔드·앱·인프라로 풀어내는 일에 집중합니다. 측정 도구의 비용과 한계까지 확인하며 데이터 정합성과 시스템 신뢰성을 다룹니다.
-
 [Tech Blog](https://smilu97.github.io/) · [Career & Awards](https://smilu97.github.io/#work) · [LinkedIn](https://www.linkedin.com/in/%EC%98%81%EC%A7%84-%EA%B9%80-301144136/) · [Email](mailto:smilup2244@gmail.com)
 
 ---
